@@ -1,6 +1,8 @@
 # SCiMA-Architecture-Framework
 SCiMA: A Systolic CiM-Based Accelerator and a Virtual Framework
 
+https://ieeexplore.ieee.org/abstract/document/11068969
+
 **A Programmable Systolic Computing-in-Memory Accelerator for CNNs**
 
 ## Overview
